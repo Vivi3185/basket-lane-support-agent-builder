@@ -1,0 +1,16 @@
+data/orders.json
+data/policy.json
+__pycache__/
+.pytest_cache/
+.env
+
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache files
+*.py[cod]
+
+# Test and coverage artifacts
+.coverage
+htmlcov/

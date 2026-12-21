@@ -1,0 +1,32 @@
+# Synthetic local demonstration configuration. Never put credentials here.
+[business]
+name = "Northwind Demo Shop"
+support_identity = "Northwind Demo Support"
+
+[refund_policy]
+currency = "CAD"
+refund_window_days = 30
+maximum_refund_amount = "250.00"
+manager_approval_limit = "100.00"
+request_expiry_days = 7
+human_approval_required = true
+
+[conversation]
+confirmation_minutes = 5
+order_id_pattern = "\\bDEMO-\\d{4}\\b"
+escalate_on_dependency_failure = true
+
+[adapters]
+identity = "test_fake"
+orders = "test_fake"
+delivery = "test_fake"
+human_review = "test_fake"
+refund_execution = "test_fake"
+
+[synthetic_demo_data]
+customer_subject = "demo-customer-001"
+order_id = "DEMO-1001"
+order_amount = "120.00"
+order_currency = "CAD"
+sample_refund_amount = "45.00"
+sample_reason = "The item arrived damaged"

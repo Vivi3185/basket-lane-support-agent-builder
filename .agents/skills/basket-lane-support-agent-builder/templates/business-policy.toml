@@ -1,0 +1,26 @@
+# Copy and adapt for a new business. Use decimal strings; never put secrets here.
+[business]
+name = "Example Business"
+support_identity = "Example Support"
+
+[refund_policy]
+currency = "USD"
+refund_window_days = 14
+maximum_refund_amount = "500.00"
+manager_approval_limit = "200.00"
+human_approval_required = true
+
+[conversation]
+confirmation_minutes = 5
+order_id_pattern = "\\bORD-\\d+\\b"
+escalate_on_dependency_failure = true
+
+# These are host composition labels, not dynamically imported Python classes.
+[adapter_bindings]
+identity = "host-defined identity provider"
+orders = "host-defined order repository"
+delivery = "host-defined delivery tracker"
+approval = "host-defined approval workflow and authorizer"
+human_review = "host-defined review publisher"
+audit = "host-defined audit sink"
+refund_execution = "host-defined; separately gated and provider-idempotent"

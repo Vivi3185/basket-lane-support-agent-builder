@@ -1,0 +1,7 @@
+pytest
+fastapi>=0.115,<0.120
+pydantic>=2.7,<3.0
+uvicorn>=0.30,<1.0
+SQLAlchemy>=2.0,<3.0
+alembic>=1.13,<2.0
+psycopg[binary]>=3.2,<4.0
