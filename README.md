@@ -51,7 +51,7 @@ Use Python 3.10 or newer.
 
 Clone the repository:
 
-```bash
+```powershell
 git clone https://github.com/Vivi3185/basket-lane-support-agent-builder.git
 cd basket-lane-support-agent-builder
 ```
@@ -67,7 +67,7 @@ python -m venv venv
 
 Install dependencies:
 
-```bash
+```powershell
 pip install -r requirements.txt
 ```
 
@@ -79,7 +79,7 @@ The project includes a synthetic local demonstration using test-only in-memory a
 
 Run:
 
-```bash
+```powershell
 python -m examples.local_demo --scenario pending
 ```
 
@@ -96,7 +96,7 @@ Available scenarios:
 
 For example:
 
-```bash
+```powershell
 python -m examples.local_demo --scenario approved
 ```
 
@@ -106,7 +106,7 @@ See [Demo Walkthrough](docs/demo.md).
 
 Run the builder test suite:
 
-```bash
+```powershell
 python -m pytest -q tests
 ```
 
